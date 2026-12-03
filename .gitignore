@@ -1,0 +1,12 @@
+# 构建产物
+build/
+*.apk
+*.idsig
+dist/*.apk
+# 签名密钥不进公开仓库（本机保留；丢失将导致老用户无法覆盖安装）
+release.keystore
+# 截图与临时
+shots/
+ui_dump*.xml
+__pycache__/
+*.pyc

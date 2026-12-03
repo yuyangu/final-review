@@ -1,0 +1,2271 @@
+{
+  "subjects": [
+    {
+      "id": "m",
+      "name": "高等数学1",
+      "exam": "2026-12-12",
+      "color": "#4F8EF7"
+    },
+    {
+      "id": "d",
+      "name": "数字电路",
+      "exam": "2026-12-14",
+      "color": "#34B76F"
+    },
+    {
+      "id": "p",
+      "name": "程序设计(C)",
+      "exam": "2026-12-16",
+      "color": "#F2994A"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "m1",
+      "subject": "m",
+      "name": "函数与极限",
+      "points": [
+        {
+          "id": "m1-p1",
+          "title": "极限与连续的定义",
+          "body": "极限描述 x→x₀ 时 f(x) 无限趋近 A。函数在 x₀ 连续 ⇔ 极限值等于函数值 f(x₀)。左右极限都存在且相等，极限才存在。"
+        },
+        {
+          "id": "m1-p2",
+          "title": "两个重要极限",
+          "body": "lim(x→0) sin x/x = 1；lim(x→∞) (1+1/x)^x = e。1^∞ 型未定式优先考虑第二个重要极限。"
+        },
+        {
+          "id": "m1-p3",
+          "title": "等价无穷小替换",
+          "body": "x→0 时：sin x~x、tan x~x、1−cos x~x²/2、ln(1+x)~x、e^x−1~x、(1+x)^α−1~αx。只在乘除因子中整体替换，加减中慎用。"
+        },
+        {
+          "id": "m1-p4",
+          "title": "间断点分类",
+          "body": "第一类：左右极限都存在（相等但≠函数值为可去；不相等为跳跃）。第二类：左右极限至少一个不存在（无穷间断、振荡间断，如 sin(1/x) 在 x=0）。"
+        },
+        {
+          "id": "m1-p5",
+          "title": "洛必达法则",
+          "body": "只对 0/0 或 ∞/∞ 型：分子分母分别求导再求极限。用之前必须验证类型，并结合等价无穷小化简；极限不存在时法则失效不能硬用。"
+        }
+      ],
+      "formulas": [
+        {
+          "id": "m1-f1",
+          "name": "两个重要极限",
+          "body": "\\lim_{x\\to 0}\\dfrac{\\sin x}{x}=1；\\lim_{x\\to\\infty}(1+\\dfrac{1}{x})^{x}=e"
+        },
+        {
+          "id": "m1-f2",
+          "name": "等价无穷小表 (x→0)",
+          "body": "\\sin x\\sim x；\\tan x\\sim x；1-\\cos x\\sim\\dfrac{x^{2}}{2}；\\ln(1+x)\\sim x；e^{x}-1\\sim x；(1+x)^{\\alpha}-1\\sim\\alpha x"
+        },
+        {
+          "id": "m1-f3",
+          "name": "连续判据",
+          "body": "\\lim_{x\\to x_{0}}f(x)=f(x_{0})\\ \\Leftrightarrow\\ f 在 x_{0} 连续"
+        },
+        {
+          "id": "m1-f4",
+          "name": "夹逼准则",
+          "body": "g(x)\\leq f(x)\\leq h(x)，且 g、h 极限同为 A\\ \\Rightarrow\\ f 的极限也是 A"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "subject": "m",
+      "name": "导数与微分",
+      "points": [
+        {
+          "id": "m2-p1",
+          "title": "导数定义",
+          "body": "f′(x₀) = lim(h→0) [f(x₀+h)−f(x₀)]/h，几何意义是切线斜率。可导 ⇒ 连续；连续 ⇏ 可导（如 |x| 在 0）。"
+        },
+        {
+          "id": "m2-p2",
+          "title": "求导法则",
+          "body": "乘积 (uv)′ = u′v + uv′；商 (u/v)′ = (u′v − uv′)/v²；复合函数链式法则：由外向内逐层求导再相乘。"
+        },
+        {
+          "id": "m2-p3",
+          "title": "基本导数表",
+          "body": "(xᵃ)′=axᵃ⁻¹；(eˣ)′=eˣ；(aˣ)′=aˣln a；(ln x)′=1/x；(sin x)′=cos x；(cos x)′=−sin x；(tan x)′=sec²x；(arctan x)′=1/(1+x²)。"
+        },
+        {
+          "id": "m2-p4",
+          "title": "隐函数与参数方程求导",
+          "body": "隐函数：方程两边对 x 求导，把 y 视为 x 的函数，解出 y′。参数方程 x=x(t), y=y(t)：dy/dx = y′(t)/x′(t)。"
+        },
+        {
+          "id": "m2-p5",
+          "title": "微分与近似计算",
+          "body": "dy = f′(x)dx。近似公式：f(x₀+Δx) ≈ f(x₀) + f′(x₀)Δx，Δx 越小越准。"
+        }
+      ],
+      "formulas": [
+        {
+          "id": "m2-f1",
+          "name": "导数定义",
+          "body": "f'(x_{0})=\\lim_{h\\to 0}\\dfrac{f(x_{0}+h)-f(x_{0})}{h}"
+        },
+        {
+          "id": "m2-f2",
+          "name": "四则求导",
+          "body": "(uv)'=u'v+uv'；\\left(\\dfrac{u}{v}\\right)'=\\dfrac{u'v-uv'}{v^{2}}"
+        },
+        {
+          "id": "m2-f3",
+          "name": "基本导数表",
+          "body": "(e^{x})'=e^{x}；(\\ln x)'=\\dfrac{1}{x}；(\\sin x)'=\\cos x；(\\cos x)'=-\\sin x；(\\tan x)'=\\sec^{2}x；(x^{a})'=ax^{a-1}"
+        },
+        {
+          "id": "m2-f4",
+          "name": "微分与近似",
+          "body": "\\mathrm{d}y=f'(x)\\mathrm{d}x；f(x_{0}+\\Delta x)\\approx f(x_{0})+f'(x_{0})\\Delta x"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "subject": "m",
+      "name": "中值定理与导数应用",
+      "points": [
+        {
+          "id": "m3-p1",
+          "title": "罗尔定理",
+          "body": "f 在 [a,b] 连续、(a,b) 可导、f(a)=f(b) ⇒ 存在 ξ∈(a,b) 使 f′(ξ)=0。三个条件缺一不可。"
+        },
+        {
+          "id": "m3-p2",
+          "title": "拉格朗日中值定理",
+          "body": "f 在 [a,b] 连续、(a,b) 可导 ⇒ f(b)−f(a) = f′(ξ)(b−a)。罗尔定理的推广，柯西定理又是它的推广。"
+        },
+        {
+          "id": "m3-p3",
+          "title": "单调性与极值",
+          "body": "f′>0 单调增，f′<0 单调减。驻点（f′=0）两侧导数变号才是极值点；f″(x₀)>0 极小，f″(x₀)<0 极大。"
+        },
+        {
+          "id": "m3-p4",
+          "title": "凹凸性与拐点",
+          "body": "f″>0 曲线是凹的（下凸），f″<0 是凸的；f″ 变号处为拐点。"
+        },
+        {
+          "id": "m3-p5",
+          "title": "渐近线",
+          "body": "垂直：x→x₀⁻⁺ 时 f→∞，则 x=x₀。水平：lim(x→∞) f(x)=A，则 y=A。斜：k=lim f(x)/x，b=lim [f(x)−kx]，则 y=kx+b。"
+        }
+      ],
+      "formulas": [
+        {
+          "id": "m3-f1",
+          "name": "拉格朗日中值定理",
+          "body": "f(b)-f(a)=f'(\\xi)(b-a)，\\xi\\in(a,b)"
+        },
+        {
+          "id": "m3-f2",
+          "name": "极值判定",
+          "body": "f'(x_{0})=0 且两侧 f' 变号 \\Rightarrow x_{0} 是极值点；f''(x_{0})>0 极小，f''(x_{0})<0 极大"
+        },
+        {
+          "id": "m3-f3",
+          "name": "斜渐近线",
+          "body": "k=\\lim_{x\\to\\infty}\\dfrac{f(x)}{x}，b=\\lim_{x\\to\\infty}[f(x)-kx]，渐近线 y=kx+b"
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "subject": "m",
+      "name": "不定积分",
+      "points": [
+        {
+          "id": "m4-p1",
+          "title": "原函数与不定积分",
+          "body": "F′(x)=f(x) 则 F 是 f 的一个原函数；∫f(x)dx = F(x) + C，任意常数 C 不能丢，同一函数的原函数可差一个常数。"
+        },
+        {
+          "id": "m4-p2",
+          "title": "基本积分表",
+          "body": "∫xᵃdx = xᵃ⁺¹/(a+1)+C (a≠−1)；∫1/x dx = ln|x|+C；∫eˣdx = eˣ+C；∫cos x dx = sin x+C；∫sin x dx = −cos x+C；∫sec²x dx = tan x+C。"
+        },
+        {
+          "id": "m4-p3",
+          "title": "第一类换元（凑微分）",
+          "body": "凑成 ∫f(g(x))·g′(x)dx = ∫f(u)du。常用：x dx=½d(x²)、dx/x=d(ln x)、eˣdx=d(eˣ)、cos x dx=d(sin x)。"
+        },
+        {
+          "id": "m4-p4",
+          "title": "第二类换元（三角换元）",
+          "body": "被积函数含 √(a²−x²) 令 x=a·sin t；含 √(a²+x²) 令 x=a·tan t；含 √(x²−a²) 令 x=a·sec t。"
+        },
+        {
+          "id": "m4-p5",
+          "title": "分部积分",
+          "body": "∫u dv = uv − ∫v du。选 u 的优先口诀「反对幂指三」：反三角、对数、幂函数、指数、三角，排前面的作 u。"
+        }
+      ],
+      "formulas": [
+        {
+          "id": "m4-f1",
+          "name": "基本积分表",
+          "body": "\\int x^{a}\\mathrm{d}x=\\dfrac{x^{a+1}}{a+1}+C；\\int\\dfrac{1}{x}\\mathrm{d}x=\\ln|x|+C；\\int e^{x}\\mathrm{d}x=e^{x}+C；\\int\\cos x\\,\\mathrm{d}x=\\sin x+C；\\int\\sin x\\,\\mathrm{d}x=-\\cos x+C"
+        },
+        {
+          "id": "m4-f2",
+          "name": "分部积分",
+          "body": "\\int u\\,\\mathrm{d}v=uv-\\int v\\,\\mathrm{d}u"
+        },
+        {
+          "id": "m4-f3",
+          "name": "常用凑微分",
+          "body": "x\\,\\mathrm{d}x=\\dfrac{1}{2}\\mathrm{d}(x^{2})；\\dfrac{\\mathrm{d}x}{x}=\\mathrm{d}(\\ln x)；e^{x}\\mathrm{d}x=\\mathrm{d}(e^{x})；\\cos x\\,\\mathrm{d}x=\\mathrm{d}(\\sin x)"
+        },
+        {
+          "id": "m4-f4",
+          "name": "三角换元",
+          "body": "\\sqrt{a^{2}-x^{2}}\\to x=a\\sin t；\\sqrt{a^{2}+x^{2}}\\to x=a\\tan t；\\sqrt{x^{2}-a^{2}}\\to x=a\\sec t"
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "subject": "m",
+      "name": "定积分及应用",
+      "points": [
+        {
+          "id": "m5-p1",
+          "title": "牛顿-莱布尼茨公式",
+          "body": "定积分是曲边梯形面积的极限（分割、求和、取极限）。∫ₐᵇ f(x)dx = F(b) − F(a)，F 为任一原函数。"
+        },
+        {
+          "id": "m5-p2",
+          "title": "定积分换元与分部",
+          "body": "换元时必须同时换上下限（换元必换限）；∫ₐᵇ u dv = [uv]ₐᵇ − ∫ₐᵇ v du。"
+        },
+        {
+          "id": "m5-p3",
+          "title": "变限积分求导",
+          "body": "Φ(x)=∫ₐˣ f(t)dt ⇒ Φ′(x)=f(x)；上限为 g(x) 时 Φ′(x)=f(g(x))·g′(x)。连续函数必有原函数（变限积分就是一个）。"
+        },
+        {
+          "id": "m5-p4",
+          "title": "面积与旋转体体积",
+          "body": "y=f(x)≥0 与 x 轴围成面积 S=∫ₐᵇ f dx；绕 x 轴旋转一周体积 V = π∫ₐᵇ f²(x)dx。"
+        },
+        {
+          "id": "m5-p5",
+          "title": "反常积分",
+          "body": "无穷区间 ∫ₐ^∞ f dx = lim(b→∞) ∫ₐᵇ f dx；瑕点同样取极限。极限存在才收敛，不存在则发散。"
+        }
+      ],
+      "formulas": [
+        {
+          "id": "m5-f1",
+          "name": "牛顿-莱布尼茨公式",
+          "body": "\\int_{a}^{b}f(x)\\mathrm{d}x=F(b)-F(a)"
+        },
+        {
+          "id": "m5-f2",
+          "name": "变限积分求导",
+          "body": "\\left[\\int_{a}^{x}f(t)\\mathrm{d}t\\right]'=f(x)；\\left[\\int_{a}^{g(x)}f(t)\\mathrm{d}t\\right]'=f(g(x))\\cdot g'(x)"
+        },
+        {
+          "id": "m5-f3",
+          "name": "旋转体体积",
+          "body": "绕 x 轴：V=\\pi\\int_{a}^{b}f^{2}(x)\\mathrm{d}x"
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "subject": "m",
+      "name": "微分方程",
+      "points": [
+        {
+          "id": "m6-p1",
+          "title": "基本概念",
+          "body": "方程的阶 = 最高阶导数的阶。通解含独立任意常数（个数=阶数）；满足初始条件的解叫特解。"
+        },
+        {
+          "id": "m6-p2",
+          "title": "可分离变量",
+          "body": "形如 y′=f(x)·g(y)：把 g(y) 除过去、f(x) 乘过来，dy/g(y) = f(x)dx，两边分别积分。"
+        },
+        {
+          "id": "m6-p3",
+          "title": "一阶线性方程",
+          "body": "y′ + P(x)y = Q(x)。通解公式（常数变易法/公式法）；Q=0 时为齐次，可直接分离变量。"
+        },
+        {
+          "id": "m6-p4",
+          "title": "二阶常系数齐次",
+          "body": "y″+py′+qy=0，特征方程 r²+pr+q=0：两个不同实根 → C₁e^(r₁x)+C₂e^(r₂x)；二重根 → (C₁+C₂x)e^(rx)；共轭复根 α±βi → e^(αx)(C₁cos βx+C₂sin βx)。"
+        },
+        {
+          "id": "m6-p5",
+          "title": "二阶非齐次特解设定",
+          "body": "右端 f(x)=Pₘ(x)e^(λx)：设特解 y* = xᵏ·Qₘ(x)·e^(λx)；λ 不是特征根 k=0，是单根 k=1，是重根 k=2。"
+        }
+      ],
+      "formulas": [
+        {
+          "id": "m6-f1",
+          "name": "一阶线性通解",
+          "body": "y'+P(x)y=Q(x)\\ \\Rightarrow\\ y=e^{-\\int P\\mathrm{d}x}\\left[\\int Q\\,e^{\\int P\\mathrm{d}x}\\mathrm{d}x+C\\right]"
+        },
+        {
+          "id": "m6-f2",
+          "name": "特征方程",
+          "body": "y''+py'+qy=0\\ \\Leftrightarrow\\ r^{2}+pr+q=0"
+        },
+        {
+          "id": "m6-f3",
+          "name": "分离变量",
+          "body": "y'=f(x)g(y)\\ \\Rightarrow\\ \\int\\dfrac{\\mathrm{d}y}{g(y)}=\\int f(x)\\mathrm{d}x"
+        }
+      ]
+    },
+    {
+      "id": "d1",
+      "subject": "d",
+      "name": "数制与码制",
+      "points": [
+        {
+          "id": "d1-p1",
+          "title": "进制转换",
+          "body": "二→十：按权展开求和。十→二：除 2 取余倒排。二↔十六：每 4 位二进制对应 1 位十六进制，小数点两侧各自分组补齐。"
+        },
+        {
+          "id": "d1-p2",
+          "title": "8421BCD 码",
+          "body": "用 4 位二进制表示 1 位十进制数 0~9；1010~1111 是禁用码。注意 BCD ≠ 二进制：(13)₁₀ 的 BCD 是 0001 0011，而二进制是 1101。"
+        },
+        {
+          "id": "d1-p3",
+          "title": "格雷码",
+          "body": "相邻两个码字只有一位不同，抗误读。二进制→格雷码：最高位不变，其余各位 = 相邻两位异或。"
+        },
+        {
+          "id": "d1-p4",
+          "title": "原码、反码、补码",
+          "body": "正数三者相同。负数：反码=原码除符号位逐位取反；补码=反码+1。补码的 0 表示唯一，把减法统一成加法。"
+        },
+        {
+          "id": "d1-p5",
+          "title": "奇偶校验",
+          "body": "附加 1 位校验位使整个码字中 1 的个数为奇数（奇校验）或偶数（偶校验）；只能发现奇数个位出错，不能纠错。"
+        }
+      ],
+      "formulas": [
+        {
+          "id": "d1-f1",
+          "name": "二进制↔十六进制",
+          "body": "每 4 位一组：1010=A，1011=B，1100=C，1101=D，1110=E，1111=F"
+        },
+        {
+          "id": "d1-f2",
+          "name": "二进制→格雷码",
+          "body": "G(i)=B(i+1)\\oplus B(i)（相邻位异或，最高位直接抄）"
+        },
+        {
+          "id": "d1-f3",
+          "name": "负数补码",
+          "body": "补码 = 反码 + 1；符号位 1 表示负数"
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "subject": "d",
+      "name": "逻辑代数基础",
+      "points": [
+        {
+          "id": "d2-p1",
+          "title": "基本逻辑运算",
+          "body": "与(·)、或(+)、非(′)。异或 A⊕B = A′B + AB′：相同出 0，不同出 1。同或恰相反。"
+        },
+        {
+          "id": "d2-p2",
+          "title": "基本定律",
+          "body": "A+A′=1，A·A′=0，A+1=1，A·0=0；德摩根：(AB)′=A′+B′，(A+B)′=A′B′；A+AB=A（吸收律）。"
+        },
+        {
+          "id": "d2-p3",
+          "title": "公式法化简",
+          "body": "常用吸收法 A+AB=A、消去法 A+A′B=A+B、配项法 A+AB′=A+B。目标：最简与或式——乘积项最少、每项变量最少。"
+        },
+        {
+          "id": "d2-p4",
+          "title": "卡诺图化简",
+          "body": "相邻格（含循环相邻）只有一个变量不同；2ᵏ 个相邻的 1 格圈在一起可消去 k 个变量；圈要越大越好、覆盖所有 1。"
+        },
+        {
+          "id": "d2-p5",
+          "title": "最小项与标准式",
+          "body": "n 变量有 2ⁿ 个最小项，每个最小项对应一组变量取值。任何逻辑函数都能展开为最小项之和（标准与或式）。"
+        }
+      ],
+      "formulas": [
+        {
+          "id": "d2-f1",
+          "name": "德摩根定律",
+          "body": "(A\\cdot B)'=A'+B'；(A+B)'=A'\\cdot B'"
+        },
+        {
+          "id": "d2-f2",
+          "name": "常用化简公式",
+          "body": "A+AB=A；A+A'B=A+B；AB+A'B=B"
+        },
+        {
+          "id": "d2-f3",
+          "name": "异或性质",
+          "body": "A\\oplus B=A'B+AB'；A\\oplus A=0；A\\oplus 1=A'"
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "subject": "d",
+      "name": "组合逻辑电路",
+      "points": [
+        {
+          "id": "d3-p1",
+          "title": "组合逻辑特点与分析",
+          "body": "输出只取决于当前输入，无记忆、无反馈。分析步骤：写表达式 → 化简 → 列真值表 → 归纳逻辑功能。"
+        },
+        {
+          "id": "d3-p2",
+          "title": "编码器与译码器",
+          "body": "编码器把输入编成二进制代码；译码器相反，把代码翻译成输出信号。74LS138 是 3 线-8 线译码器，3 个使能端全满足才工作，输出低电平有效。"
+        },
+        {
+          "id": "d3-p3",
+          "title": "数据选择器",
+          "body": "在地址控制下从多路数据中选 1 路输出。n 位地址选 2ⁿ 路数据：74LS153 是双 4 选 1（2 位地址）。"
+        },
+        {
+          "id": "d3-p4",
+          "title": "半加器与全加器",
+          "body": "半加器不考虑低位进位；全加器考虑：和 S = A⊕B⊕Ci，进位 Co = AB + Ci·(A⊕B)。"
+        },
+        {
+          "id": "d3-p5",
+          "title": "竞争与冒险",
+          "body": "同一信号经不同路径延时不同到达同一门叫竞争，可能输出尖峰脉冲即冒险。消除：加冗余项、输出并滤波电容、引入选通脉冲。"
+        }
+      ],
+      "formulas": [
+        {
+          "id": "d3-f1",
+          "name": "全加器",
+          "body": "S=A\\oplus B\\oplus C_{i}；C_{o}=AB+C_{i}(A\\oplus B)"
+        },
+        {
+          "id": "d3-f2",
+          "name": "译码器实现函数",
+          "body": "74LS138 输出低电平有效，F=\\sum m(i) 用与非门对 \\overline{Y_{i}} 求反实现"
+        },
+        {
+          "id": "d3-f3",
+          "name": "4选1数据选择器",
+          "body": "Y=A_{1}'A_{0}'D_{0}+A_{1}'A_{0}D_{1}+A_{1}A_{0}'D_{2}+A_{1}A_{0}D_{3}"
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "subject": "d",
+      "name": "触发器",
+      "points": [
+        {
+          "id": "d4-p1",
+          "title": "触发器的性质",
+          "body": "两个稳定状态 0 和 1，能存储 1 位二进制信息，是时序电路的基本存储单元。按触发方式分电平触发与边沿触发。"
+        },
+        {
+          "id": "d4-p2",
+          "title": "基本 RS 触发器",
+          "body": "两个与非门交叉耦合构成，低电平有效：置 0 端、置 1 端同时有效（都为 0）是禁止状态，输出不定。"
+        },
+        {
+          "id": "d4-p3",
+          "title": "JK 触发器",
+          "body": "特性方程 Q* = JQ′ + K′Q。J=K=0 保持；J=K=1 翻转（计数态）；J=1,K=0 置 1；J=0,K=1 置 0。"
+        },
+        {
+          "id": "d4-p4",
+          "title": "D 触发器",
+          "body": "Q* = D：时钟有效沿到来时输出跟随输入，是构成寄存器的基本单元。"
+        },
+        {
+          "id": "d4-p5",
+          "title": "T 触发器",
+          "body": "Q* = T⊕Q。T=1 时每个时钟翻转一次，天然用于二分频与计数；T=0 保持。"
+        }
+      ],
+      "formulas": [
+        {
+          "id": "d4-f1",
+          "name": "JK 特性方程",
+          "body": "Q^{n+1}=JQ'+K'Q"
+        },
+        {
+          "id": "d4-f2",
+          "name": "D 特性方程",
+          "body": "Q^{n+1}=D"
+        },
+        {
+          "id": "d4-f3",
+          "name": "T 特性方程",
+          "body": "Q^{n+1}=T\\oplus Q"
+        }
+      ]
+    },
+    {
+      "id": "d5",
+      "subject": "d",
+      "name": "时序逻辑电路",
+      "points": [
+        {
+          "id": "d5-p1",
+          "title": "时序电路特点",
+          "body": "输出由当前输入和电路当前状态共同决定，必须含触发器等存储元件。所有触发器共用一个时钟为同步，否则异步。"
+        },
+        {
+          "id": "d5-p2",
+          "title": "时序电路分析步骤",
+          "body": "写各触发器驱动方程 → 代入特性方程得状态方程 → 列状态转移表 → 画状态图/时序图 → 说明电路功能。"
+        },
+        {
+          "id": "d5-p3",
+          "title": "计数器",
+          "body": "按模分二进制/十进制等；按时钟分同步/异步。74LS161 是 4 位二进制同步计数器：异步清零、同步置数、进位输出。"
+        },
+        {
+          "id": "d5-p4",
+          "title": "任意进制计数器",
+          "body": "用清零法或置数法把 2ⁿ 进制截成 N 进制。模 N 至少需要 ⌈log₂N⌉ 个触发器。异步清零的过渡态是瞬时的。"
+        },
+        {
+          "id": "d5-p5",
+          "title": "寄存器与移位寄存器",
+          "body": "n 位寄存器用 n 个 D 触发器。移位寄存器在时钟作用下逐位移动，可实现串行↔并行转换、数值延时和乘除 2。"
+        }
+      ],
+      "formulas": [
+        {
+          "id": "d5-f1",
+          "name": "计数器容量",
+          "body": "n 个触发器最多构成模 2^{n} 计数器"
+        },
+        {
+          "id": "d5-f2",
+          "name": "模 N 计数器",
+          "body": "所需触发器个数 n\\geq\\log_{2}N（取整数）"
+        },
+        {
+          "id": "d5-f3",
+          "name": "74LS161 改模",
+          "body": "清零法：计到 N 时 \\overline{CR}=0 异步清零；置数法：计到 N-1 时同步置入 0"
+        }
+      ]
+    },
+    {
+      "id": "d6",
+      "subject": "d",
+      "name": "脉冲产生与整形",
+      "points": [
+        {
+          "id": "d6-p1",
+          "title": "555 定时器结构",
+          "body": "内部：2 个电压比较器 + 1 个 RS 触发器 + 放电管 + 3 个 5kΩ 电阻分压。正向阈值 2/3·VCC，负向阈值 1/3·VCC。"
+        },
+        {
+          "id": "d6-p2",
+          "title": "多谐振荡器",
+          "body": "无稳态电路，上电自动振荡输出矩形波。555 多谐振荡器充放电回路决定周期：T ≈ 0.7(RA+2RB)C。"
+        },
+        {
+          "id": "d6-p3",
+          "title": "单稳态触发器",
+          "body": "一个稳态 + 一个暂稳态；外加触发进入暂稳态，维持时间由 RC 定时决定。用于定时、延时和整形。"
+        },
+        {
+          "id": "d6-p4",
+          "title": "施密特触发器",
+          "body": "滞回（回差）特性：正向阈值与负向阈值不同。抗干扰能力强，用于波形整形、鉴幅和开关去抖。"
+        },
+        {
+          "id": "d6-p5",
+          "title": "石英晶体振荡器",
+          "body": "Q 值极高，振荡频率仅取决于晶体固有频率，频率稳定度远高于 RC 振荡；需稳频时采用。"
+        }
+      ],
+      "formulas": [
+        {
+          "id": "d6-f1",
+          "name": "555 多谐振荡周期",
+          "body": "T\\approx 0.7(RA+2RB)C"
+        },
+        {
+          "id": "d6-f2",
+          "name": "555 两个阈值",
+          "body": "正向阈值 V_{T+}=\\dfrac{2}{3}V_{CC}；负向阈值 V_{T-}=\\dfrac{1}{3}V_{CC}"
+        },
+        {
+          "id": "d6-f3",
+          "name": "占空比",
+          "body": "q=\\dfrac{RA+RB}{RA+2RB}"
+        }
+      ]
+    },
+    {
+      "id": "p1",
+      "subject": "p",
+      "name": "数据类型与表达式",
+      "points": [
+        {
+          "id": "p1-p1",
+          "title": "基本类型与字节数",
+          "body": "char 1、short 2、int 4、long ≥4、float 4、double 8 字节。sizeof 返回字节数；类型决定取值范围与精度。"
+        },
+        {
+          "id": "p1-p2",
+          "title": "常量与转义",
+          "body": "整型常量：十进制、八进制(0 前缀)、十六进制(0x 前缀)。转义字符 \\n 换行、\\t 制表、\\\\ 反斜杠、\\' 单引号。字符串常量末尾隐含 \\0。"
+        },
+        {
+          "id": "p1-p3",
+          "title": "类型转换",
+          "body": "自动转换按「低到高」：char/short → int → long → float → double。赋值时右值转成左值类型，可能截断丢失精度。强制转换：(int)x。"
+        },
+        {
+          "id": "p1-p4",
+          "title": "运算符与自增自减",
+          "body": "优先级：算术 > 关系 > 逻辑 > 赋值。% 只用于整型。i++ 先取值后加 1；++i 先加 1 后取值。逻辑运算短路求值。"
+        },
+        {
+          "id": "p1-p5",
+          "title": "条件与逗号运算符",
+          "body": "exp1 ? exp2 : exp3 三目运算符，可嵌套。逗号表达式 (a,b,c) 的值是最后一个表达式 c 的值。"
+        }
+      ],
+      "formulas": [
+        {
+          "id": "p1-f1",
+          "name": "常见类型字节数",
+          "body": "char 1；short 2；int 4；float 4；double 8"
+        },
+        {
+          "id": "p1-f2",
+          "name": "自增自减",
+          "body": "i++：先取值，再加 1；++i：先加 1，再取值"
+        },
+        {
+          "id": "p1-f3",
+          "name": "短路求值",
+          "body": "a && b：a 假则不算 b；a || b：a 真则不算 b"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "subject": "p",
+      "name": "控制结构",
+      "points": [
+        {
+          "id": "p2-p1",
+          "title": "if 与 switch",
+          "body": "else 与最近未配对的 if 配对。switch 表达式须为整型/字符型，case 后是常量，漏写 break 会继续执行后续 case（贯穿）。"
+        },
+        {
+          "id": "p2-p2",
+          "title": "while 与 do-while",
+          "body": "while 先判断后执行，条件不满足可一次都不执行；do-while 先执行后判断，循环体至少执行一次。"
+        },
+        {
+          "id": "p2-p3",
+          "title": "for 循环",
+          "body": "for(初始化; 条件; 更新)。三个表达式都可省略，省略条件即为死循环 for(;;)。"
+        },
+        {
+          "id": "p2-p4",
+          "title": "break 与 continue",
+          "body": "break 跳出本层循环（或 switch）；continue 只结束本次循环，回到条件判断继续下一轮。"
+        },
+        {
+          "id": "p2-p5",
+          "title": "循环设计要点",
+          "body": "计数循环用 for，条件循环用 while；嵌套循环外层走一步内层走一轮；注意累加变量初始化和死循环边界。"
+        }
+      ],
+      "formulas": [
+        {
+          "id": "p2-f1",
+          "name": "while vs do-while",
+          "body": "while 先判后执行（可能 0 次）；do-while 先执行后判（至少 1 次）"
+        },
+        {
+          "id": "p2-f2",
+          "name": "break vs continue",
+          "body": "break：跳出本层循环；continue：结束本次循环进入下一轮"
+        },
+        {
+          "id": "p2-f3",
+          "name": "switch 贯穿",
+          "body": "case 只作入口标号，漏 break 会继续执行后续 case 语句"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "subject": "p",
+      "name": "数组与字符串",
+      "points": [
+        {
+          "id": "p3-p1",
+          "title": "一维数组",
+          "body": "int a[10] 下标 0~9。部分初始化时剩余元素自动为 0。数组名代表首元素地址，是地址常量。"
+        },
+        {
+          "id": "p3-p2",
+          "title": "二维数组",
+          "body": "int a[3][4] 按行优先连续存储；可分行初始化。作函数参数时第二维（列数）必须写明。"
+        },
+        {
+          "id": "p3-p3",
+          "title": "字符串与常用函数",
+          "body": "字符数组以 \\0 结尾才是字符串。strlen 求长度（不含 \\0）；strcpy 复制；strcat 拼接；strcmp 按字典序比较，前者小返回负值。"
+        },
+        {
+          "id": "p3-p4",
+          "title": "经典算法",
+          "body": "冒泡排序：相邻比较交换，n 个元素最多 n−1 趟；顺序查找逐个比对；逆序存放用首尾交换。"
+        },
+        {
+          "id": "p3-p5",
+          "title": "越界问题",
+          "body": "C 不检查数组下标越界，越界写会破坏相邻内存造成隐蔽 bug；scanf 读字符串要保证缓冲区足够大。"
+        }
+      ],
+      "formulas": [
+        {
+          "id": "p3-f1",
+          "name": "strlen vs sizeof",
+          "body": "strlen(\"abc\")=3（不含 \\0）；sizeof(\"abc\")=4（含 \\0）"
+        },
+        {
+          "id": "p3-f2",
+          "name": "冒泡排序",
+          "body": "n 个元素最多 n−1 趟；每趟把当前最大值冒泡到末尾"
+        },
+        {
+          "id": "p3-f3",
+          "name": "strcmp 返回值",
+          "body": "s1 < s2 返回负值；相等返回 0；s1 > s2 返回正值"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "subject": "p",
+      "name": "函数",
+      "points": [
+        {
+          "id": "p4-p1",
+          "title": "定义、声明与传值",
+          "body": "形参是实参的拷贝（传值调用），函数内修改形参不影响实参；要修改实参必须传地址。函数应先声明（原型）后调用。"
+        },
+        {
+          "id": "p4-p2",
+          "title": "递归",
+          "body": "函数调用自身；必须含终止条件 + 递推关系。递归深度过大导致栈溢出。"
+        },
+        {
+          "id": "p4-p3",
+          "title": "作用域与生命周期",
+          "body": "局部变量只在块内有效；static 局部变量只初始化一次、跨调用保持值、生命周期为整个程序；全局变量从定义处到文件末尾可见。"
+        },
+        {
+          "id": "p4-p4",
+          "title": "返回值",
+          "body": "return 返回一个值，类型应与声明一致。void 函数无返回值。返回局部变量的地址是危险操作（函数返回后局部变量消亡）。"
+        },
+        {
+          "id": "p4-p5",
+          "title": "库函数",
+          "body": "使用标准库需 #include 对应头文件：stdio.h 输入输出、math.h 数学函数、string.h 字符串处理。"
+        }
+      ],
+      "formulas": [
+        {
+          "id": "p4-f1",
+          "name": "传值调用",
+          "body": "形参 = 实参的拷贝；改形参不动实参；改实参需传地址"
+        },
+        {
+          "id": "p4-f2",
+          "name": "递归两要素",
+          "body": "终止条件 + 递推关系，如 n! : f(0)=1，f(n)=n·f(n−1)"
+        },
+        {
+          "id": "p4-f3",
+          "name": "static 局部变量",
+          "body": "首次进入函数时初始化一次；跨调用保持值；生命周期 = 整个程序"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "subject": "p",
+      "name": "指针",
+      "points": [
+        {
+          "id": "p5-p1",
+          "title": "指针基础",
+          "body": "指针变量存放地址。& 取地址、* 解引用：int a=3,*p=&a; 则 *p 就是 a。未初始化的野指针和空指针解引用都是严重错误。"
+        },
+        {
+          "id": "p5-p2",
+          "title": "指针与数组",
+          "body": "a[i] 等价于 *(a+i)。数组名在表达式中退化为首元素指针，但它是地址常量，不能 a++。"
+        },
+        {
+          "id": "p5-p3",
+          "title": "指针与函数",
+          "body": "传地址实现「输出参数」：swap(int *a, int *b) 可交换实参。数组作参数退化为指针，函数内 sizeof 拿不到数组长度，长度要额外传参。"
+        },
+        {
+          "id": "p5-p4",
+          "title": "指针运算",
+          "body": "p+1 移动一个元素的大小（按指向类型，不是 1 字节）。指向同一数组的指针相减得到元素个数。"
+        },
+        {
+          "id": "p5-p5",
+          "title": "二级指针与 NULL",
+          "body": "int **pp 是指向指针的指针，常用于函数内修改指针本身。NULL 是空指针常量，解引用它属于运行期未定义行为。"
+        }
+      ],
+      "formulas": [
+        {
+          "id": "p5-f1",
+          "name": "核心等价式",
+          "body": "a[i] ⇔ *(a+i)；&a[i] ⇔ a+i"
+        },
+        {
+          "id": "p5-f2",
+          "name": "指针移动",
+          "body": "p+1 前进 sizeof(指向类型) 个字节，即 1 个元素"
+        },
+        {
+          "id": "p5-f3",
+          "name": "swap 模板",
+          "body": "void swap(int *a,int *b){int t=*a;*a=*b;*b=t;}"
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "subject": "p",
+      "name": "结构体与文件",
+      "points": [
+        {
+          "id": "p6-p1",
+          "title": "结构体定义与访问",
+          "body": "struct Point { int x, y; }; 变量访问成员用点号 p.x，指针访问用箭头 p->x（等价 (*p).x）。"
+        },
+        {
+          "id": "p6-p2",
+          "title": "结构体与函数",
+          "body": "同类型结构体变量可以整体赋值、作参数（传值拷贝整个结构体）、作返回值；大结构体传指针更高效。"
+        },
+        {
+          "id": "p6-p3",
+          "title": "typedef 与内存对齐",
+          "body": "typedef struct { ... } Name; 之后直接 Name s;。sizeof(结构体) ≥ 各成员字节数之和，因为编译器做对齐填充。"
+        },
+        {
+          "id": "p6-p4",
+          "title": "文件打开与关闭",
+          "body": "FILE *fp = fopen(\"a.txt\", \"r\"); 模式：r 读、w 写（覆盖）、a 追加，加 b 表示二进制。返回 NULL 表示打开失败；用完必须 fclose。"
+        },
+        {
+          "id": "p6-p5",
+          "title": "文件读写函数",
+          "body": "fgetc/fputc 读写一个字符；fgets/fputs 按行；fscanf/fprintf 格式化；fread/fwrite 块读写（二进制）；feof 判断是否到文件尾。"
+        }
+      ],
+      "formulas": [
+        {
+          "id": "p6-f1",
+          "name": "成员访问",
+          "body": "变量 p.x ⇔ 指针 p->x ⇔ (*p).x"
+        },
+        {
+          "id": "p6-f2",
+          "name": "fopen 模式",
+          "body": "r 读 / w 写覆盖 / a 追加；+ 表示可读写；b 表示二进制"
+        },
+        {
+          "id": "p6-f3",
+          "name": "fopen 检查",
+          "body": "if ((fp=fopen(\"f\",\"r\"))==NULL) 表示打开失败"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "m1-q1",
+      "ch": "m1",
+      "type": "choice",
+      "stem": "\\lim_{x\\to 0}\\dfrac{\\sin 3x}{x} = ",
+      "opts": [
+        "0",
+        "1",
+        "3",
+        "\\dfrac{1}{3}"
+      ],
+      "ans": 2,
+      "exp": "\\sin 3x\\sim 3x，故极限为 3。"
+    },
+    {
+      "id": "m1-q2",
+      "ch": "m1",
+      "type": "choice",
+      "stem": "\\lim_{x\\to\\infty}(1+\\dfrac{2}{x})^{x} = ",
+      "opts": [
+        "e",
+        "e^{2}",
+        "2e",
+        "1"
+      ],
+      "ans": 1,
+      "exp": "(1+\\dfrac{2}{x})^{x} 是 1^{\\infty} 型，凑第二个重要极限得 e^{2}。"
+    },
+    {
+      "id": "m1-q3",
+      "ch": "m1",
+      "type": "tf",
+      "stem": "x\\to 0 时，1-\\cos x 与 \\dfrac{x^{2}}{2} 是等价无穷小。",
+      "ansText": "对",
+      "exp": "1-\\cos x\\sim\\dfrac{x^{2}}{2}。"
+    },
+    {
+      "id": "m1-q4",
+      "ch": "m1",
+      "type": "choice",
+      "stem": "f(x)=\\sin\\dfrac{1}{x} 在 x=0 处的间断点是",
+      "opts": [
+        "可去间断点",
+        "跳跃间断点",
+        "振荡间断点（第二类）",
+        "不是间断点"
+      ],
+      "ans": 2,
+      "exp": "x→0 时 sin(1/x) 极限不存在且振荡，属第二类振荡间断。"
+    },
+    {
+      "id": "m1-q5",
+      "ch": "m1",
+      "type": "blank",
+      "stem": "\\lim_{x\\to 0}\\dfrac{\\tan 2x}{\\sin 5x} = ",
+      "ansText": "2/5",
+      "exp": "\\tan 2x\\sim 2x，\\sin 5x\\sim 5x，\\dfrac{2x}{5x}=\\dfrac{2}{5}。"
+    },
+    {
+      "id": "m1-q6",
+      "ch": "m1",
+      "type": "choice",
+      "stem": "洛必达法则可直接用于哪类未定式？",
+      "opts": [
+        "0/0 型",
+        "∞−∞ 型",
+        "0·∞ 型",
+        "任意未定式"
+      ],
+      "ans": 0,
+      "exp": "0/0 与 ∞/∞ 可直接用；其他类型要先化成这两种。"
+    },
+    {
+      "id": "m1-q7",
+      "ch": "m1",
+      "type": "tf",
+      "stem": "若 f(x) 在 x₀ 处左右极限都存在且相等，则 f 在 x₀ 连续。",
+      "ansText": "错",
+      "exp": "还需极限值等于函数值 f(x₀)，如可去间断点左右极限相等但不连续。"
+    },
+    {
+      "id": "m1-q8",
+      "ch": "m1",
+      "type": "blank",
+      "stem": "\\lim_{n\\to\\infty}(1+\\dfrac{1}{n})^{n} = ",
+      "ansText": "e",
+      "exp": "第二个重要极限。"
+    },
+    {
+      "id": "m2-q1",
+      "ch": "m2",
+      "type": "choice",
+      "stem": "f(x)=x^{2} 在 x=1 处的导数 = ",
+      "opts": [
+        "1",
+        "2",
+        "x",
+        "0"
+      ],
+      "ans": 1,
+      "exp": "f'=2x，f'(1)=2。"
+    },
+    {
+      "id": "m2-q2",
+      "ch": "m2",
+      "type": "choice",
+      "stem": "y=\\ln 3x 的导数 y' = ",
+      "opts": [
+        "\\dfrac{1}{3x}",
+        "\\dfrac{3}{x}",
+        "\\dfrac{1}{x}",
+        "3x"
+      ],
+      "ans": 2,
+      "exp": "(\\ln 3x)'=\\dfrac{3}{3x}=\\dfrac{1}{x}。"
+    },
+    {
+      "id": "m2-q3",
+      "ch": "m2",
+      "type": "choice",
+      "stem": "y=e^{2x} 的导数 = ",
+      "opts": [
+        "e^{2x}",
+        "2e^{2x}",
+        "\\dfrac{e^{2x}}{2}",
+        "2x\\,e^{2x}"
+      ],
+      "ans": 1,
+      "exp": "链式法则：外层 e^{u} 导数不变，内层 (2x)'=2。"
+    },
+    {
+      "id": "m2-q4",
+      "ch": "m2",
+      "type": "tf",
+      "stem": "可导函数一定连续。",
+      "ansText": "对",
+      "exp": "可导 ⇒ 连续；反例 |x| 连续但在 0 不可导。"
+    },
+    {
+      "id": "m2-q5",
+      "ch": "m2",
+      "type": "tf",
+      "stem": "连续函数一定可导。",
+      "ansText": "错",
+      "exp": "反例 |x| 在 x=0 连续但不可导。"
+    },
+    {
+      "id": "m2-q6",
+      "ch": "m2",
+      "type": "blank",
+      "stem": "y=\\sin x，则 \\mathrm{d}y = ",
+      "ansText": "cos x|cosx",
+      "exp": "\\mathrm{d}y=f'(x)\\mathrm{d}x=\\cos x\\,\\mathrm{d}x。"
+    },
+    {
+      "id": "m2-q7",
+      "ch": "m2",
+      "type": "choice",
+      "stem": "(x\\sin x)' = ",
+      "opts": [
+        "\\sin x+x\\cos x",
+        "\\cos x",
+        "\\sin x",
+        "x\\cos x"
+      ],
+      "ans": 0,
+      "exp": "乘积法则：(uv)'=u'v+uv'=1\\cdot\\sin x+x\\cos x。"
+    },
+    {
+      "id": "m2-q8",
+      "ch": "m2",
+      "type": "blank",
+      "stem": "参数方程 x=t^{2}, y=t^{3}，则 \\dfrac{\\mathrm{d}y}{\\mathrm{d}x} = ",
+      "ansText": "3t/2",
+      "exp": "\\dfrac{\\mathrm{d}y}{\\mathrm{d}x}=\\dfrac{y'(t)}{x'(t)}=\\dfrac{3t^{2}}{2t}=\\dfrac{3t}{2}。"
+    },
+    {
+      "id": "m3-q1",
+      "ch": "m3",
+      "type": "choice",
+      "stem": "罗尔定理的结论是存在 \\xi 使",
+      "opts": [
+        "f(\\xi)=0",
+        "f'(\\xi)=0",
+        "f''(\\xi)=0",
+        "f'(\\xi)=1"
+      ],
+      "ans": 1,
+      "exp": "端点值相等时内部必有水平切线。"
+    },
+    {
+      "id": "m3-q2",
+      "ch": "m3",
+      "type": "choice",
+      "stem": "拉格朗日中值定理：f(b)-f(a) = ",
+      "opts": [
+        "f'(\\xi)(b-a)",
+        "f'(\\xi)(b+a)",
+        "f(\\xi)(b-a)",
+        "f'(a)(b-a)"
+      ],
+      "ans": 0,
+      "exp": "标准形式 f(b)-f(a)=f'(\\xi)(b-a)，\\xi\\in(a,b)。"
+    },
+    {
+      "id": "m3-q3",
+      "ch": "m3",
+      "type": "tf",
+      "stem": "驻点一定是极值点。",
+      "ansText": "错",
+      "exp": "如 y=x³ 在 x=0 是驻点但不是极值点，需两侧导数变号。"
+    },
+    {
+      "id": "m3-q4",
+      "ch": "m3",
+      "type": "choice",
+      "stem": "y=x^{3}-3x 的极大值点在",
+      "opts": [
+        "x=1",
+        "x=−1",
+        "x=0",
+        "x=3"
+      ],
+      "ans": 1,
+      "exp": "y'=3x^{2}-3=0 得 x=\\pm 1；y''=6x，x=-1 时 y''=-6<0 为极大。"
+    },
+    {
+      "id": "m3-q5",
+      "ch": "m3",
+      "type": "blank",
+      "stem": "y=x^{2} 在全体实数上是凹（下凸）的，因为 y'' = ",
+      "ansText": "2",
+      "exp": "y''=2>0，曲线下凸。"
+    },
+    {
+      "id": "m3-q6",
+      "ch": "m3",
+      "type": "choice",
+      "stem": "曲线 y=\\dfrac{1}{x} 的垂直渐近线是",
+      "opts": [
+        "y=0",
+        "x=0",
+        "x=1",
+        "没有"
+      ],
+      "ans": 1,
+      "exp": "x\\to 0 时 |y|\\to\\infty，故 x=0 是垂直渐近线；y=0 是水平渐近线。"
+    },
+    {
+      "id": "m3-q7",
+      "ch": "m3",
+      "type": "tf",
+      "stem": "f 在 [a,b] 连续且在 (a,b) 可导时，拉格朗日中值定理成立。",
+      "ansText": "对",
+      "exp": "这正是定理的两个条件。"
+    },
+    {
+      "id": "m4-q1",
+      "ch": "m4",
+      "type": "choice",
+      "stem": "\\int x^{3}\\,\\mathrm{d}x = ",
+      "opts": [
+        "x^{4}+C",
+        "\\dfrac{x^{4}}{4}+C",
+        "3x^{2}+C",
+        "\\dfrac{x^{3}}{3}+C"
+      ],
+      "ans": 1,
+      "exp": "幂函数积分：指数加 1 作分母。"
+    },
+    {
+      "id": "m4-q2",
+      "ch": "m4",
+      "type": "choice",
+      "stem": "\\int \\dfrac{1}{x}\\,\\mathrm{d}x = ",
+      "opts": [
+        "\\ln x+C",
+        "\\ln|x|+C",
+        "\\dfrac{1}{x^{2}}+C",
+        "-\\dfrac{1}{x^{2}}+C"
+      ],
+      "ans": 1,
+      "exp": "被积函数定义域含负数，绝对值不能丢。"
+    },
+    {
+      "id": "m4-q3",
+      "ch": "m4",
+      "type": "blank",
+      "stem": "\\int e^{x}\\,\\mathrm{d}x = ",
+      "ansText": "e^x+C",
+      "exp": "e^{x} 是自己的原函数。"
+    },
+    {
+      "id": "m4-q4",
+      "ch": "m4",
+      "type": "choice",
+      "stem": "\\int \\cos x\\,\\mathrm{d}x = ",
+      "opts": [
+        "\\sin x+C",
+        "-\\sin x+C",
+        "\\cos x+C",
+        "\\tan x+C"
+      ],
+      "ans": 0,
+      "exp": "对 \\sin x 求导还原出 \\cos x。"
+    },
+    {
+      "id": "m4-q5",
+      "ch": "m4",
+      "type": "choice",
+      "stem": "计算 \\int x e^{x}\\,\\mathrm{d}x 应使用",
+      "opts": [
+        "凑微分",
+        "分部积分",
+        "三角换元",
+        "有理函数分解"
+      ],
+      "ans": 1,
+      "exp": "取 u=x、\\mathrm{d}v=e^{x}\\mathrm{d}x，用分部积分。"
+    },
+    {
+      "id": "m4-q6",
+      "ch": "m4",
+      "type": "blank",
+      "stem": "\\int \\sec^{2}x\\,\\mathrm{d}x = ",
+      "ansText": "tan x+C|tanx+C",
+      "exp": "(\\tan x)'=\\sec^{2}x。"
+    },
+    {
+      "id": "m4-q7",
+      "ch": "m4",
+      "type": "tf",
+      "stem": "不定积分的结果必须带任意常数 C。",
+      "ansText": "对",
+      "exp": "原函数全体 = 某一个原函数 + C。"
+    },
+    {
+      "id": "m5-q1",
+      "ch": "m5",
+      "type": "choice",
+      "stem": "\\int_{0}^{1} x^{2}\\,\\mathrm{d}x = ",
+      "opts": [
+        "1",
+        "1/2",
+        "1/3",
+        "2/3"
+      ],
+      "ans": 2,
+      "exp": "\\left[\\dfrac{x^{3}}{3}\\right]_{0}^{1}=\\dfrac{1}{3}。"
+    },
+    {
+      "id": "m5-q2",
+      "ch": "m5",
+      "type": "choice",
+      "stem": "\\int_{0}^{\\pi} \\sin x\\,\\mathrm{d}x = ",
+      "opts": [
+        "0",
+        "1",
+        "2",
+        "π"
+      ],
+      "ans": 2,
+      "exp": "[-\\cos x]_{0}^{\\pi}=-(-1)-(-1)=2。"
+    },
+    {
+      "id": "m5-q3",
+      "ch": "m5",
+      "type": "blank",
+      "stem": "\\dfrac{\\mathrm{d}}{\\mathrm{d}x}\\int_{0}^{x}\\cos t\\,\\mathrm{d}t = ",
+      "ansText": "cos x|cosx",
+      "exp": "变限积分求导：被积函数在上限处的值。"
+    },
+    {
+      "id": "m5-q4",
+      "ch": "m5",
+      "type": "tf",
+      "stem": "定积分换元积分时必须同时更换上下限。",
+      "ansText": "对",
+      "exp": "换元必换限，否则结果对应不同区间。"
+    },
+    {
+      "id": "m5-q5",
+      "ch": "m5",
+      "type": "choice",
+      "stem": "直线 y=x\\ (0\\leq x\\leq 1) 与 x 轴围成的面积 = ",
+      "opts": [
+        "1/2",
+        "1",
+        "2",
+        "1/4"
+      ],
+      "ans": 0,
+      "exp": "三角形面积 \\dfrac{1}{2}，即 \\int_{0}^{1}x\\,\\mathrm{d}x=\\dfrac{1}{2}。"
+    },
+    {
+      "id": "m5-q6",
+      "ch": "m5",
+      "type": "choice",
+      "stem": "曲线 y=f(x) 绕 x 轴旋转一周的体积 V = ",
+      "opts": [
+        "\\pi\\int f\\,\\mathrm{d}x",
+        "\\pi\\int f^{2}\\,\\mathrm{d}x",
+        "2\\pi\\int f\\,\\mathrm{d}x",
+        "\\int f^{2}\\,\\mathrm{d}x"
+      ],
+      "ans": 1,
+      "exp": "圆盘法：每个截面是半径 f(x) 的圆。"
+    },
+    {
+      "id": "m5-q7",
+      "ch": "m5",
+      "type": "blank",
+      "stem": "\\int_{1}^{e}\\dfrac{1}{x}\\,\\mathrm{d}x = ",
+      "ansText": "1",
+      "exp": "[\\ln x]_{1}^{e}=\\ln e-\\ln 1=1。"
+    },
+    {
+      "id": "m6-q1",
+      "ch": "m6",
+      "type": "choice",
+      "stem": "方程 y''+y=0 的通解是",
+      "opts": [
+        "C_{1}\\cos x+C_{2}\\sin x",
+        "C e^{x}",
+        "C_{1}e^{x}+C_{2}e^{-x}",
+        "C\\cos x"
+      ],
+      "ans": 0,
+      "exp": "特征方程 r^{2}+1=0，r=\\pm i 为共轭复根，\\alpha=0，\\beta=1。"
+    },
+    {
+      "id": "m6-q2",
+      "ch": "m6",
+      "type": "choice",
+      "stem": "微分方程 y'=2xy 的通解是",
+      "opts": [
+        "y=C e^{x^{2}}",
+        "y=2x+C",
+        "y=C e^{2x}",
+        "y=x^{2}+C"
+      ],
+      "ans": 0,
+      "exp": "分离变量 \\dfrac{\\mathrm{d}y}{y}=2x\\,\\mathrm{d}x，积分得 \\ln y=x^{2}+C_{1}。"
+    },
+    {
+      "id": "m6-q3",
+      "ch": "m6",
+      "type": "tf",
+      "stem": "一阶线性方程 y'+P(x)y=Q(x) 当 Q=0 时是可分离变量的齐次方程。",
+      "ansText": "对",
+      "exp": "y′ = −P(x)y，dy/y = −P(x)dx 可分离。"
+    },
+    {
+      "id": "m6-q4",
+      "ch": "m6",
+      "type": "blank",
+      "stem": "y''-y=0 的通解 y = （用 C_{1}、C_{2} 表示）",
+      "ansText": "C1e^x+C2e^(-x)",
+      "exp": "特征方程 r^{2}-1=0，r=\\pm 1，两个不同实根。"
+    },
+    {
+      "id": "m6-q5",
+      "ch": "m6",
+      "type": "choice",
+      "stem": "(x+1)y'=y 的通解是",
+      "opts": [
+        "y=C(x+1)",
+        "y=x+C",
+        "y=C e^{x}",
+        "y=\\ln(x+1)+C"
+      ],
+      "ans": 0,
+      "exp": "分离变量 \\dfrac{\\mathrm{d}y}{y}=\\dfrac{\\mathrm{d}x}{x+1}，\\ln y=\\ln(x+1)+C_{1}。"
+    },
+    {
+      "id": "m6-q6",
+      "ch": "m6",
+      "type": "tf",
+      "stem": "二阶常系数齐次方程特征根为二重实根 r 时，通解为 (C₁+C₂x)e^(rx)。",
+      "ansText": "对",
+      "exp": "重根情形标准结论。"
+    },
+    {
+      "id": "d1-q1",
+      "ch": "d1",
+      "type": "choice",
+      "stem": "(1011)₂ 对应的十进制数是",
+      "opts": [
+        "9",
+        "11",
+        "13",
+        "15"
+      ],
+      "ans": 1,
+      "exp": "8+2+1 = 11。"
+    },
+    {
+      "id": "d1-q2",
+      "ch": "d1",
+      "type": "blank",
+      "stem": "(25)₁₀ = (___)₂",
+      "ansText": "11001",
+      "exp": "25 = 16+8+1 = 11001。"
+    },
+    {
+      "id": "d1-q3",
+      "ch": "d1",
+      "type": "choice",
+      "stem": "十进制数 13 的 8421BCD 码是",
+      "opts": [
+        "1101",
+        "0001 0011",
+        "10011",
+        "0010 1101"
+      ],
+      "ans": 1,
+      "exp": "BCD 逐位编码：1→0001，3→0011。"
+    },
+    {
+      "id": "d1-q4",
+      "ch": "d1",
+      "type": "tf",
+      "stem": "格雷码相邻两个码字只有一位不同。",
+      "ansText": "对",
+      "exp": "这正是格雷码抗误读的核心性质。"
+    },
+    {
+      "id": "d1-q5",
+      "ch": "d1",
+      "type": "choice",
+      "stem": "−5 的 4 位补码（含符号位）是",
+      "opts": [
+        "1011",
+        "1100",
+        "1010",
+        "0101"
+      ],
+      "ans": 0,
+      "exp": "5=0101 → 反码 1010 → 补码 1011。"
+    },
+    {
+      "id": "d1-q6",
+      "ch": "d1",
+      "type": "blank",
+      "stem": "(1A)₁₆ = (___)₁₀",
+      "ansText": "26",
+      "exp": "1×16 + 10 = 26。"
+    },
+    {
+      "id": "d2-q1",
+      "ch": "d2",
+      "type": "choice",
+      "stem": "化简 A + A′B =",
+      "opts": [
+        "A′+B",
+        "A+B",
+        "AB",
+        "A′B′"
+      ],
+      "ans": 1,
+      "exp": "消去律：A+A′B = A+B。"
+    },
+    {
+      "id": "d2-q2",
+      "ch": "d2",
+      "type": "choice",
+      "stem": "德摩根定律：(A+B)′ =",
+      "opts": [
+        "A′+B′",
+        "A′·B′",
+        "A+B",
+        "A′B"
+      ],
+      "ans": 1,
+      "exp": "或的非 = 非的与。"
+    },
+    {
+      "id": "d2-q3",
+      "ch": "d2",
+      "type": "blank",
+      "stem": "A ⊕ A = ___",
+      "ansText": "0",
+      "exp": "自己异或自己恒为 0。"
+    },
+    {
+      "id": "d2-q4",
+      "ch": "d2",
+      "type": "tf",
+      "stem": "卡诺图中两个相邻的 1 格合并可消去 1 个变量。",
+      "ansText": "对",
+      "exp": "2ᵏ 个相邻 1 格合并消去 k 个变量。"
+    },
+    {
+      "id": "d2-q5",
+      "ch": "d2",
+      "type": "choice",
+      "stem": "4 变量卡诺图共有___个方格",
+      "opts": [
+        "4",
+        "8",
+        "16",
+        "32"
+      ],
+      "ans": 2,
+      "exp": "2⁴ = 16。"
+    },
+    {
+      "id": "d2-q6",
+      "ch": "d2",
+      "type": "choice",
+      "stem": "F = AB + A′B 的最简结果是",
+      "opts": [
+        "A",
+        "B",
+        "1",
+        "A′"
+      ],
+      "ans": 1,
+      "exp": "提取 B：B(A+A′) = B。"
+    },
+    {
+      "id": "d2-q7",
+      "ch": "d2",
+      "type": "tf",
+      "stem": "最简与或式要求乘积项最少，且每项变量数最少。",
+      "ansText": "对",
+      "exp": "最简的两个标准。"
+    },
+    {
+      "id": "d3-q1",
+      "ch": "d3",
+      "type": "choice",
+      "stem": "组合逻辑电路的特点是",
+      "opts": [
+        "有记忆功能",
+        "输出仅取决于当前输入",
+        "内部含反馈",
+        "输出与历史状态有关"
+      ],
+      "ans": 1,
+      "exp": "无记忆无反馈是组合逻辑的定义特征。"
+    },
+    {
+      "id": "d3-q2",
+      "ch": "d3",
+      "type": "choice",
+      "stem": "74LS138 是",
+      "opts": [
+        "3 线-8 线译码器",
+        "8 线-3 线编码器",
+        "数据选择器",
+        "加法器"
+      ],
+      "ans": 0,
+      "exp": "3 位输入译出 8 个低电平有效输出。"
+    },
+    {
+      "id": "d3-q3",
+      "ch": "d3",
+      "type": "tf",
+      "stem": "半加器考虑来自低位的进位输入。",
+      "ansText": "错",
+      "exp": "全加器才考虑 Ci；半加器只有本位两个输入。"
+    },
+    {
+      "id": "d3-q4",
+      "ch": "d3",
+      "type": "blank",
+      "stem": "全加器的和输出 S = A ⊕ B ⊕ ___",
+      "ansText": "ci|cin",
+      "exp": "全加器 S = A⊕B⊕Ci。"
+    },
+    {
+      "id": "d3-q5",
+      "ch": "d3",
+      "type": "choice",
+      "stem": "消除竞争冒险的常用方法",
+      "opts": [
+        "增加冗余项",
+        "输出端并滤波电容",
+        "引入选通脉冲",
+        "以上都可以"
+      ],
+      "ans": 3,
+      "exp": "三种都是教材给出的消除办法。"
+    },
+    {
+      "id": "d3-q6",
+      "ch": "d3",
+      "type": "choice",
+      "stem": "8 选 1 数据选择器需要___位地址输入",
+      "opts": [
+        "2",
+        "3",
+        "4",
+        "8"
+      ],
+      "ans": 1,
+      "exp": "2³ = 8，n 位地址选 2ⁿ 路。"
+    },
+    {
+      "id": "d4-q1",
+      "ch": "d4",
+      "type": "choice",
+      "stem": "JK 触发器当 J=K=1 时，来一个时钟脉冲后状态",
+      "opts": [
+        "保持",
+        "置 0",
+        "置 1",
+        "翻转"
+      ],
+      "ans": 3,
+      "exp": "Q* = JQ′+K′Q = Q′，翻转即计数状态。"
+    },
+    {
+      "id": "d4-q2",
+      "ch": "d4",
+      "type": "choice",
+      "stem": "D 触发器的特性方程是",
+      "opts": [
+        "Q* = D",
+        "Q* = D′",
+        "Q* = JQ′+K′Q",
+        "Q* = T⊕Q"
+      ],
+      "ans": 0,
+      "exp": "输出在有效沿跟随 D。"
+    },
+    {
+      "id": "d4-q3",
+      "ch": "d4",
+      "type": "tf",
+      "stem": "基本 RS 触发器（与非门构成，低电平有效）两个输入同时为 0 时输出状态不定。",
+      "ansText": "对",
+      "exp": "这是禁止使用的状态。"
+    },
+    {
+      "id": "d4-q4",
+      "ch": "d4",
+      "type": "blank",
+      "stem": "T 触发器 T=1 时，每来一个时钟脉冲输出___一次",
+      "ansText": "翻转|反转|取反|变反",
+      "exp": "Q* = T⊕Q，T=1 时 Q*=Q′。"
+    },
+    {
+      "id": "d4-q5",
+      "ch": "d4",
+      "type": "choice",
+      "stem": "把 D 触发器的 Q̄ 端接到自己的 D 端，则每来一个时钟输出",
+      "opts": [
+        "保持",
+        "翻转一次",
+        "置 1",
+        "置 0"
+      ],
+      "ans": 1,
+      "exp": "D=Q′，故 Q*=Q′，等效 T=1 的 T 触发器，可作二分频。"
+    },
+    {
+      "id": "d4-q6",
+      "ch": "d4",
+      "type": "tf",
+      "stem": "触发器是时序逻辑电路的基本存储单元。",
+      "ansText": "对",
+      "exp": "时序电路必备存储元件。"
+    },
+    {
+      "id": "d5-q1",
+      "ch": "d5",
+      "type": "choice",
+      "stem": "时序逻辑电路的输出取决于",
+      "opts": [
+        "仅当前输入",
+        "仅当前状态",
+        "当前输入和电路状态",
+        "仅时钟脉冲"
+      ],
+      "ans": 2,
+      "exp": "时序 = 组合 + 存储，输出与输入和状态都有关。"
+    },
+    {
+      "id": "d5-q2",
+      "ch": "d5",
+      "type": "choice",
+      "stem": "74LS161 是",
+      "opts": [
+        "4 位二进制同步计数器",
+        "十进制同步计数器",
+        "移位寄存器",
+        "3 线-8 线译码器"
+      ],
+      "ans": 0,
+      "exp": "4 位二进制同步计数器，异步清零、同步置数。"
+    },
+    {
+      "id": "d5-q3",
+      "ch": "d5",
+      "type": "tf",
+      "stem": "同步时序电路中所有触发器共用同一个时钟。",
+      "ansText": "对",
+      "exp": "同步的定义。"
+    },
+    {
+      "id": "d5-q4",
+      "ch": "d5",
+      "type": "blank",
+      "stem": "构成模 10 计数器至少需要___个触发器",
+      "ansText": "4",
+      "exp": "2⁴=16 ≥ 10 > 2³=8，取 4 个。"
+    },
+    {
+      "id": "d5-q5",
+      "ch": "d5",
+      "type": "choice",
+      "stem": "用 74LS161 异步清零法构成十进制计数器，应在计到___时清零",
+      "opts": [
+        "9",
+        "10",
+        "11",
+        "16"
+      ],
+      "ans": 1,
+      "exp": "计到 10（1010）瞬间异步清零，10 是瞬时过渡态，有效状态 0~9。"
+    },
+    {
+      "id": "d5-q6",
+      "ch": "d5",
+      "type": "tf",
+      "stem": "移位寄存器可以实现串行数据与并行数据的相互转换。",
+      "ansText": "对",
+      "exp": "串入并出、并入串出都是典型应用。"
+    },
+    {
+      "id": "d6-q1",
+      "ch": "d6",
+      "type": "choice",
+      "stem": "555 定时器内部包含",
+      "opts": [
+        "2 个比较器和 1 个 RS 触发器",
+        "3 个 RS 触发器",
+        "1 个译码器",
+        "2 个计数器"
+      ],
+      "ans": 0,
+      "exp": "两个电压比较器 + RS 触发器 + 放电管 + 3 个 5kΩ 分压电阻。"
+    },
+    {
+      "id": "d6-q2",
+      "ch": "d6",
+      "type": "blank",
+      "stem": "555 多谐振荡器周期 T ≈ 0.7(RA + 2RB)·___",
+      "ansText": "c|电容",
+      "exp": "T = 0.7(RA+2RB)C，C 是定时电容。"
+    },
+    {
+      "id": "d6-q3",
+      "ch": "d6",
+      "type": "choice",
+      "stem": "单稳态触发器的主要用途是",
+      "opts": [
+        "产生连续振荡",
+        "定时与整形",
+        "存储数据",
+        "计数分频"
+      ],
+      "ans": 1,
+      "exp": "触发后暂稳态维持 RC 时间，做定时、延时、整形。"
+    },
+    {
+      "id": "d6-q4",
+      "ch": "d6",
+      "type": "tf",
+      "stem": "施密特触发器具有滞回特性，两个阈值电压不同。",
+      "ansText": "对",
+      "exp": "回差电压 = VT+ − VT−，抗干扰的关键。"
+    },
+    {
+      "id": "d6-q5",
+      "ch": "d6",
+      "type": "choice",
+      "stem": "要求振荡频率高度稳定时应采用",
+      "opts": [
+        "RC 振荡",
+        "施密特整形",
+        "石英晶体振荡器",
+        "单稳态触发"
+      ],
+      "ans": 2,
+      "exp": "晶体 Q 值高、频率只取决于自身固有频率。"
+    },
+    {
+      "id": "p1-q1",
+      "ch": "p1",
+      "type": "choice",
+      "stem": "常见平台上 sizeof(int) 的值为",
+      "opts": [
+        "1",
+        "2",
+        "4",
+        "8"
+      ],
+      "ans": 2,
+      "exp": "int 通常占 4 字节。"
+    },
+    {
+      "id": "p1-q2",
+      "ch": "p1",
+      "type": "choice",
+      "stem": "十六进制常量 0x1A 的十进制值是",
+      "opts": [
+        "16",
+        "26",
+        "32",
+        "10"
+      ],
+      "ans": 1,
+      "exp": "1×16 + 10 = 26。"
+    },
+    {
+      "id": "p1-q3",
+      "ch": "p1",
+      "type": "tf",
+      "stem": "字符串常量 \"abc\" 在内存中占 3 个字节。",
+      "ansText": "错",
+      "exp": "末尾还有 \\0，共 4 字节。"
+    },
+    {
+      "id": "p1-q4",
+      "ch": "p1",
+      "type": "choice",
+      "stem": "int a=3, b=5; 表达式 a/b 的值是",
+      "opts": [
+        "0.6",
+        "1",
+        "0",
+        "2"
+      ],
+      "ans": 2,
+      "exp": "两个整数相除仍取整数部分 0。"
+    },
+    {
+      "id": "p1-q5",
+      "ch": "p1",
+      "type": "choice",
+      "stem": "表达式 5 % 3 的值是",
+      "opts": [
+        "2",
+        "1.67",
+        "1",
+        "0"
+      ],
+      "ans": 0,
+      "exp": "% 是取余运算，只用于整数。"
+    },
+    {
+      "id": "p1-q6",
+      "ch": "p1",
+      "type": "blank",
+      "stem": "表达式 10 > 3 && 2 || 5 < 1 的值是 ___",
+      "ansText": "1",
+      "exp": "真值运算得 1：&& 优先于 ||，前半为真短路，整体为 1。"
+    },
+    {
+      "id": "p1-q7",
+      "ch": "p1",
+      "type": "choice",
+      "stem": "int a=2, b=3; 表达式 (a>b) ? a : b 的值是",
+      "opts": [
+        "2",
+        "3",
+        "1",
+        "0"
+      ],
+      "ans": 1,
+      "exp": "a>b 为假，取冒号后的 b=3。"
+    },
+    {
+      "id": "p2-q1",
+      "ch": "p2",
+      "type": "choice",
+      "stem": "do-while 与 while 的主要区别是",
+      "opts": [
+        "do-while 循环体至少执行一次",
+        "while 循环体至少执行一次",
+        "没有区别",
+        "do-while 不允许嵌套"
+      ],
+      "ans": 0,
+      "exp": "do-while 先执行后判断。"
+    },
+    {
+      "id": "p2-q2",
+      "ch": "p2",
+      "type": "choice",
+      "stem": "switch 中某个 case 缺少 break，执行完该 case 后会",
+      "opts": [
+        "编译报错",
+        "继续执行后续 case（贯穿）",
+        "跳出整个函数",
+        "重新开始循环"
+      ],
+      "ans": 1,
+      "exp": "case 只是入口标号，没有 break 就一路执行下去。"
+    },
+    {
+      "id": "p2-q3",
+      "ch": "p2",
+      "type": "tf",
+      "stem": "for(;;) 是合法的死循环写法。",
+      "ansText": "对",
+      "exp": "条件表达式缺省视为真。"
+    },
+    {
+      "id": "p2-q4",
+      "ch": "p2",
+      "type": "blank",
+      "stem": "循环 for(i=0; i<5; i++) 的循环体共执行___次",
+      "ansText": "5",
+      "exp": "i 取 0,1,2,3,4 共 5 次。"
+    },
+    {
+      "id": "p2-q5",
+      "ch": "p2",
+      "type": "choice",
+      "stem": "continue 语句的作用是",
+      "opts": [
+        "跳出本层循环",
+        "结束本次循环进入下一轮",
+        "跳出所有循环",
+        "结束整个程序"
+      ],
+      "ans": 1,
+      "exp": "break 才是跳出本层循环。"
+    },
+    {
+      "id": "p2-q6",
+      "ch": "p2",
+      "type": "choice",
+      "stem": "int i=0, s=0; while(i<10){ i++; if(i%2==0) continue; s+=i; } 循环结束后 s =",
+      "opts": [
+        "25",
+        "30",
+        "20",
+        "15"
+      ],
+      "ans": 0,
+      "exp": "累加的是奇数 1+3+5+7+9 = 25。"
+    },
+    {
+      "id": "p2-q7",
+      "ch": "p2",
+      "type": "tf",
+      "stem": "else 总是与它上面最近的、尚未配对的 if 配对。",
+      "ansText": "对",
+      "exp": "就近配对原则。"
+    },
+    {
+      "id": "p3-q1",
+      "ch": "p3",
+      "type": "choice",
+      "stem": "int a[5]={1,2,3}; 则 a[4] 的值是",
+      "opts": [
+        "随机值",
+        "0",
+        "3",
+        "编译错误"
+      ],
+      "ans": 1,
+      "exp": "部分初始化时剩余元素自动清 0。"
+    },
+    {
+      "id": "p3-q2",
+      "ch": "p3",
+      "type": "choice",
+      "stem": "int a[10] 的合法下标范围是",
+      "opts": [
+        "1~10",
+        "0~10",
+        "0~9",
+        "1~9"
+      ],
+      "ans": 2,
+      "exp": "下标从 0 到 9，10 是越界。"
+    },
+    {
+      "id": "p3-q3",
+      "ch": "p3",
+      "type": "blank",
+      "stem": "strlen(\"hello\") 的值是 ___",
+      "ansText": "5",
+      "exp": "strlen 不算末尾的 \\0。"
+    },
+    {
+      "id": "p3-q4",
+      "ch": "p3",
+      "type": "tf",
+      "stem": "strcmp(\"abc\", \"abd\") 的返回值小于 0。",
+      "ansText": "对",
+      "exp": "'c' < 'd'，前者字典序靠前返回负值。"
+    },
+    {
+      "id": "p3-q5",
+      "ch": "p3",
+      "type": "choice",
+      "stem": "二维数组 int a[3][4] 共占多少字节（int 为 4 字节）",
+      "opts": [
+        "12",
+        "48",
+        "16",
+        "24"
+      ],
+      "ans": 1,
+      "exp": "3×4×4 = 48 字节。"
+    },
+    {
+      "id": "p3-q6",
+      "ch": "p3",
+      "type": "choice",
+      "stem": "对 n 个元素做冒泡排序，最多需要___趟",
+      "opts": [
+        "n",
+        "n−1",
+        "n/2",
+        "log₂n"
+      ],
+      "ans": 1,
+      "exp": "每趟固定一个最大值到位，n−1 趟足够。"
+    },
+    {
+      "id": "p3-q7",
+      "ch": "p3",
+      "type": "tf",
+      "stem": "数组名可以当作指向首元素的指针来使用。",
+      "ansText": "对",
+      "exp": "表达式中数组名退化为首元素地址，但它是常量不可自增。"
+    },
+    {
+      "id": "p4-q1",
+      "ch": "p4",
+      "type": "choice",
+      "stem": "C 语言函数参数的传递方式是",
+      "opts": [
+        "传值",
+        "传引用",
+        "传名",
+        "以上都不是"
+      ],
+      "ans": 0,
+      "exp": "C 只有传值；传地址本质也是把地址值拷贝过去。"
+    },
+    {
+      "id": "p4-q2",
+      "ch": "p4",
+      "type": "blank",
+      "stem": "递归计算 n! 的终止条件通常是 n==0 或 n==___",
+      "ansText": "0|1",
+      "exp": "0! = 1! = 1，两者都可作为终止。"
+    },
+    {
+      "id": "p4-q3",
+      "ch": "p4",
+      "type": "tf",
+      "stem": "static 局部变量的值在多次函数调用之间保持。",
+      "ansText": "对",
+      "exp": "只初始化一次，存放在静态存储区。"
+    },
+    {
+      "id": "p4-q4",
+      "ch": "p4",
+      "type": "choice",
+      "stem": "函数返回类型为 int 但没有写 return，返回值",
+      "opts": [
+        "一定是 0",
+        "未定义",
+        "编译错误",
+        "NULL"
+      ],
+      "ans": 1,
+      "exp": "C89 下是未定义行为，别依赖它。"
+    },
+    {
+      "id": "p4-q5",
+      "ch": "p4",
+      "type": "choice",
+      "stem": "递归函数缺少终止条件会",
+      "opts": [
+        "编译错误",
+        "无限递归导致栈溢出",
+        "自动返回",
+        "逻辑错误但不崩溃"
+      ],
+      "ans": 1,
+      "exp": "调用栈无限增长直至崩溃。"
+    },
+    {
+      "id": "p4-q6",
+      "ch": "p4",
+      "type": "tf",
+      "stem": "函数原型声明 int f(int); 中的形参名可以省略。",
+      "ansText": "对",
+      "exp": "声明中类型必须有，名字可选。"
+    },
+    {
+      "id": "p5-q1",
+      "ch": "p5",
+      "type": "choice",
+      "stem": "int a=3, *p=&a; 则 *p 的值是",
+      "opts": [
+        "3",
+        "&a",
+        "p",
+        "随机值"
+      ],
+      "ans": 0,
+      "exp": "*p 解引用 p 指向的变量 a。"
+    },
+    {
+      "id": "p5-q2",
+      "ch": "p5",
+      "type": "choice",
+      "stem": "& 和 * 的关系是",
+      "opts": [
+        "互为逆运算",
+        "完全相同",
+        "毫无关系",
+        "都是乘法"
+      ],
+      "ans": 0,
+      "exp": "&*p ⇔ p，*&a ⇔ a。"
+    },
+    {
+      "id": "p5-q3",
+      "ch": "p5",
+      "type": "blank",
+      "stem": "a[i] 的等价指针写法是 *(a + ___)",
+      "ansText": "i",
+      "exp": "下标运算的本质就是地址偏移。"
+    },
+    {
+      "id": "p5-q4",
+      "ch": "p5",
+      "type": "tf",
+      "stem": "swap(int *a, int *b) 通过传地址可以交换实参变量的值。",
+      "ansText": "对",
+      "exp": "通过地址间接修改调用方的变量。"
+    },
+    {
+      "id": "p5-q5",
+      "ch": "p5",
+      "type": "choice",
+      "stem": "int a[5]; 则 sizeof(a)/sizeof(a[0]) = ",
+      "opts": [
+        "1",
+        "5",
+        "4",
+        "不确定"
+      ],
+      "ans": 1,
+      "exp": "总数组字节 / 单元素字节 = 元素个数 5。"
+    },
+    {
+      "id": "p5-q6",
+      "ch": "p5",
+      "type": "choice",
+      "stem": "解引用 NULL 指针会",
+      "opts": [
+        "返回 0",
+        "运行期未定义行为（通常崩溃）",
+        "编译错误",
+        "自动跳过"
+      ],
+      "ans": 1,
+      "exp": "空指针解引用是典型运行期错误。"
+    },
+    {
+      "id": "p5-q7",
+      "ch": "p5",
+      "type": "tf",
+      "stem": "指针 p+1 表示地址移动 1 个字节。",
+      "ansText": "错",
+      "exp": "移动一个元素大小，由指向类型决定。"
+    },
+    {
+      "id": "p6-q1",
+      "ch": "p6",
+      "type": "choice",
+      "stem": "结构体指针 p 访问成员 x 的正确写法是",
+      "opts": [
+        "(*p).x 或 p->x",
+        "p.x",
+        "*p.x",
+        "p->*x"
+      ],
+      "ans": 0,
+      "exp": "箭头等价于「星号加点」。"
+    },
+    {
+      "id": "p6-q2",
+      "ch": "p6",
+      "type": "tf",
+      "stem": "两个同类型结构体变量可以直接整体赋值。",
+      "ansText": "对",
+      "exp": "C 允许同类型结构体整体赋值拷贝。"
+    },
+    {
+      "id": "p6-q3",
+      "ch": "p6",
+      "type": "blank",
+      "stem": "以只读方式打开文本文件，fopen 的第二个参数是 ___",
+      "ansText": "r",
+      "exp": "模式 \"r\"。"
+    },
+    {
+      "id": "p6-q4",
+      "ch": "p6",
+      "type": "choice",
+      "stem": "fwrite 的用途是",
+      "opts": [
+        "格式化文本输出",
+        "二进制块写",
+        "读一个字符",
+        "关闭文件"
+      ],
+      "ans": 1,
+      "exp": "fwrite 按块写二进制数据。"
+    },
+    {
+      "id": "p6-q5",
+      "ch": "p6",
+      "type": "choice",
+      "stem": "struct S { char c; int i; }; 的 sizeof 至少为",
+      "opts": [
+        "5",
+        "8",
+        "4",
+        "1"
+      ],
+      "ans": 1,
+      "exp": "char 1 字节后填充 3 字节使 int 4 字节对齐，共 8。"
+    },
+    {
+      "id": "p6-q6",
+      "ch": "p6",
+      "type": "tf",
+      "stem": "fopen 返回 NULL 表示文件打开失败。",
+      "ansText": "对",
+      "exp": "打开失败返回空指针，必须检查。"
+    }
+  ]
+}
