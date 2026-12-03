@@ -69,12 +69,23 @@ public final class UpdateChecker {
         }
     }
 
-    /** 拉取远端版本清单；加时间戳避免 raw.githubusercontent 的 CDN 缓存。 */
+    /**
+     * 拉取远端版本清单。
+     * 优先 contents API（实时，raw.githubusercontent 有 CDN 缓存会滞后几分钟）；
+     * API 不可用（如未登录限流 403）时回退 raw.githubusercontent。
+     */
     @SuppressWarnings("unchecked")
     public static Info fetch() throws IOException {
-        String url = "https://raw.githubusercontent.com/" + OWNER + "/" + REPO + "/"
-                + BRANCH + "/dist/version.json?t=" + System.currentTimeMillis();
-        String text = httpGetText(url);
+        String api = "https://api.github.com/repos/" + OWNER + "/" + REPO
+                + "/contents/dist/version.json?ref=" + BRANCH;
+        String text;
+        try {
+            text = httpGetText(api, true);
+        } catch (IOException first) {
+            String raw = "https://raw.githubusercontent.com/" + OWNER + "/" + REPO + "/"
+                    + BRANCH + "/dist/version.json?t=" + System.currentTimeMillis();
+            text = httpGetText(raw, false);
+        }
         Info info = new Info();
         Map<String, Object> root = (Map<String, Object>) Json.parse(text);
         info.versionCode = root.get("versionCode") == null ? 0
@@ -91,7 +102,7 @@ public final class UpdateChecker {
         return o == null ? "" : String.valueOf(o);
     }
 
-    private static String httpGetText(String url) throws IOException {
+    private static String httpGetText(String url, boolean viaApi) throws IOException {
         HttpURLConnection c = (HttpURLConnection) new URL(url).openConnection();
         try {
             c.setConnectTimeout(TIMEOUT);
@@ -99,6 +110,10 @@ public final class UpdateChecker {
             c.setInstanceFollowRedirects(true);
             c.setRequestProperty("Cache-Control", "no-cache");
             c.setRequestProperty("User-Agent", "FinalReview-update");
+            if (viaApi) {
+                c.setRequestProperty("Accept", "application/vnd.github.raw");
+                c.setRequestProperty("X-GitHub-Api-Version", "2022-11-28");
+            }
             int code = c.getResponseCode();
             if (code != 200) {
                 throw new IOException("HTTP " + code + " " + c.getResponseMessage());

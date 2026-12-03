@@ -1,11 +1,11 @@
 {
-  "versionCode": 1796273369,
-  "versionName": "1.1.20261203.1249",
-  "builtAt": "2026-12-03 12:49:29",
+  "versionCode": 1796273473,
+  "versionName": "1.1.20261203.1251",
+  "builtAt": "2026-12-03 12:51:13",
   "size": 70171,
-  "sha256": "5d11fd51907a11cc214ad64825d8ae695fc9eccd25b4622547e1a9c4927088eb",
+  "sha256": "12454c440d735bc154aac8baaaa65316f788b6460d399177aa3a4e0cd6fca03f",
   "apk": "FinalReview.apk",
-  "apkUrl": "https://github.com/yuyangu/final-review/releases/download/v1.1.20261203.1249/FinalReview.apk",
+  "apkUrl": "https://github.com/yuyangu/final-review/releases/download/v1.1.20261203.1251/FinalReview.apk",
   "note": "新增检查更新：首页一键检查，发现新版本直接下载并拉起系统安装器\n新增 LaTeX 公式排版：高数题干/选项/解析与公式卡支持真分数、上下标、积分上下限\n修复知识点速查章节展开后无法收起：标题行、底部「收起本章」均可收起\n调整底栏为 56dp 标准高度，页面标题避让状态栏",
   "changelog": [
     "新增检查更新：首页一键检查，发现新版本直接下载并拉起系统安装器",
