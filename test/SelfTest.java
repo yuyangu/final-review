@@ -2,6 +2,7 @@ import com.xiaobu.finalreview.core.Judge;
 import com.xiaobu.finalreview.core.Json;
 import com.xiaobu.finalreview.core.MathText;
 import com.xiaobu.finalreview.core.Model;
+import com.xiaobu.finalreview.core.UpdatePolicy;
 import com.xiaobu.finalreview.core.Srs;
 import com.xiaobu.finalreview.core.Stats;
 
@@ -47,6 +48,7 @@ public class SelfTest {
         testStats();
         testModel();
         testMathText();
+        testUpdatePolicy();
 
         System.out.println("通过 " + passed + "，失败 " + failed);
         if (failed > 0) {
@@ -210,6 +212,22 @@ public class SelfTest {
         eq(1, st.wrongActive, "stats 错题在册");
         eq(1, st.wrongDue, "stats 错题到期");
         ok(st.daysLeft > 0, "stats 远期倒计时>0");
+    }
+
+    // ---------------- 更新判定 ----------------
+
+    static void testUpdatePolicy() {
+        ok(UpdatePolicy.isNewer(100, 99), "update 远端更新");
+        ok(!UpdatePolicy.isNewer(100, 100), "update 同版本不提示");
+        ok(!UpdatePolicy.isNewer(99, 100), "update 远端更旧不提示");
+        ok(!UpdatePolicy.isNewer(0, 0), "update 缺 code 不提示");
+        ok(UpdatePolicy.shouldUpdate(100, "", 99, ""), "update code 优先");
+        ok(UpdatePolicy.shouldUpdate(0, "1.2.0", 0, "1.1.9"), "update 名字兜底");
+        ok(!UpdatePolicy.shouldUpdate(0, "1.1.0", 0, "1.1.0"), "update 同名不提示");
+        eq(0, UpdatePolicy.compareNames("1.1.0", "1.1.0"), "update 名字相等");
+        ok(UpdatePolicy.compareNames("1.10.0", "1.9.9") > 0, "update 数字段按数值比");
+        ok(UpdatePolicy.compareNames("1.1.20261203.1243", "1.1.20261203.1242") > 0,
+                "update 时间戳版本比较");
     }
 
     // ---------------- 模型 ----------------

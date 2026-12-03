@@ -67,6 +67,27 @@ python test/ui_drive.py restart           # 重启应用
   - `wrongbook.json`：错题记录（答错次数/连对/下次重现时间/是否毕业）
 - 换自己的资料：替换 `assets/bank.json`（结构照抄现有格式，字段 id 全局唯一）重新构建即可
 
+## 检查更新 & 发布
+
+- 仓库（公开）：<https://github.com/yuyangu/final-review>
+- 更新清单：`dist/version.json`（App 读 `raw.githubusercontent.com/.../main/dist/version.json`，无需 Token）
+- 安装包：GitHub Release 资产 `FinalReview.apk`，下载地址写在清单的 `apkUrl`
+- App 内「首页 → 检查更新」：比对 versionCode → 提示更新 → 下载 → 拉起系统安装器
+
+发版（一条命令）：
+
+```bash
+PYTHONIOENCODING=utf-8 python build.py          # 自动写 version.json 并更新 dist/
+PYTHONIOENCODING=utf-8 python tools/publish_release.py   # 建仓（若无）→ 推源码 → 打标签 → 发 Release 传 APK
+```
+
+> 校园网实测封了 `github.com:443`（git push 直连超时），所以发布脚本走 **GitHub REST API（git data API）**
+> 推送提交与标签，只依赖可用的 `api.github.com`。改完代码必须重新 build 再 publish，否则清单里的
+> versionCode/sha256 会与 Release 附件不一致。
+
+签名密钥 `release.keystore` 不进公开仓库（本机保留）。**请自行备份**：丢失后老用户无法覆盖安装，
+只能卸载重装。
+
 ## 目录结构
 
 ```

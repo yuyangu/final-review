@@ -6,6 +6,7 @@ import android.content.pm.PackageInfo;
 import android.os.Build;
 
 import com.xiaobu.finalreview.core.Json;
+import com.xiaobu.finalreview.core.UpdatePolicy;
 
 import java.io.ByteArrayOutputStream;
 import java.io.File;
@@ -51,6 +52,12 @@ public final class UpdateChecker {
         } catch (Exception e) {
             return 0;
         }
+    }
+
+    /** 是否需要更新（规则在 core.UpdatePolicy，可单测）。 */
+    public static boolean needsUpdate(Info info, Context c) {
+        return UpdatePolicy.shouldUpdate(info.versionCode, info.versionName,
+                currentCode(c), currentName(c));
     }
 
     public static String currentName(Context c) {

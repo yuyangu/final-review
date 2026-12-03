@@ -222,9 +222,8 @@ public class PageHome {
                 }
                 act.runOnUiThread(new Runnable() {
                     public void run() {
-                        int cur = UpdateChecker.currentCode(act);
                         String curName = UpdateChecker.currentName(act);
-                        if (info.versionCode > cur) {
+                        if (UpdateChecker.needsUpdate(info, act)) {
                             showUpdateDialog(info, curName);
                         } else {
                             Toast.makeText(act, "已是最新版本（" + curName + "）",
