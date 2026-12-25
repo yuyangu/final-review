@@ -1,0 +1,47 @@
+{
+  "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
+  "productName": "FinalReview",
+  "version": "2.0.3",
+  "identifier": "com.xiaobu.finalreview",
+  "build": {
+    "frontendDist": "../dist-web",
+    "devUrl": "http://127.0.0.1:1420",
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "FinalReview",
+        "width": 1240,
+        "height": 820,
+        "minWidth": 390,
+        "minHeight": 620,
+        "center": true,
+        "resizable": true,
+        "fullscreen": false
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "shortDescription": "FinalReview 期末冲刺与数苑训练",
+    "longDescription": "期末冲刺与数苑自主训练一体化学习工具",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "android": {
+      "debugApplicationIdSuffix": ".debug",
+      "minSdkVersion": 26,
+      "versionCode": 2026122504
+    }
+  }
+}

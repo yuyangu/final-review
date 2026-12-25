@@ -1,12 +1,24 @@
-# 构建产物
+node_modules/
+dist-web/
+src-tauri/target/
+src-tauri/gen/android/.gradle/
+src-tauri/gen/android/build/
+src-tauri/gen/android/app/build/
+src-tauri/gen/android/.idea/
+src-tauri/gen/android/local.properties
 build/
 *.apk
 *.idsig
-dist/*.apk
-# 签名密钥不进公开仓库（本机保留；丢失将导致老用户无法覆盖安装）
-release.keystore
-# 截图与临时
+*.zip
+*.exe
 shots/
 ui_dump*.xml
 __pycache__/
 *.pyc
+legacy-v1/build/
+legacy-v1/work/
+release.keystore
+*.jks
+*.keystore
+keystore.properties
+.finalreview/

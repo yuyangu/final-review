@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f3f6fb" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b111c" />
+    <title>FinalReview · 期末冲刺</title>
+    <script>
+      (() => {
+        const media = window.matchMedia("(prefers-color-scheme: dark)");
+        const paint = () => {
+          const dark = media.matches;
+          const root = document.documentElement;
+          root.dataset.theme = dark ? "dark" : "light";
+          root.style.colorScheme = dark ? "dark" : "light";
+          root.style.backgroundColor = dark ? "#0b111c" : "#f3f6fb";
+        };
+        paint();
+        if (media.addEventListener) media.addEventListener("change", paint);
+        else if (media.addListener) media.addListener(paint);
+      })();
+    </script>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232f6fed'/%3E%3Cpath d='M8 9.5c3-1.2 5.4-1 8 .8 2.6-1.8 5-2 8-.8v13.5c-3-1.1-5.4-1-8 .8-2.6-1.8-5-1.9-8-.8V9.5Z' fill='white'/%3E%3Cpath d='M16 10.3v13.5' stroke='%232f6fed' stroke-width='1.8'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="/vendor/katex/katex.min.css" />
+  </head>
+  <body>
+    <div id="app"></div>
+    <div id="toast-root" class="toast-root" aria-live="polite"></div>
+    <div id="modal-root" class="modal-root"></div>
+    <script src="/vendor/katex/katex.min.js"></script>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
